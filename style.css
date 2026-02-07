@@ -1,0 +1,105 @@
+body {
+    background-color: #1E1E1E; 
+    margin: 0;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+.register-container {
+    max-width: 800px; 
+    margin: 100px auto 50px auto;
+    border-radius: 40px;
+    border: 3px solid #AE9CE2;
+    background: #1E1E1E;
+    padding: 50px;
+    position: relative;
+}
+
+.icon-wrapper {
+    position: absolute;
+    top: -60px; 
+    left: 50%;  
+    transform: translateX(-50%); 
+    width: 120px;
+    height: 120px;
+    background-color: #1E1E1E; 
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.icon-wrapper img {
+    width: 130px; 
+    height: auto;
+}
+
+.form-control {
+    border: 2px solid #D1ABD7;
+    background: none;
+    border-radius: 100px;
+    color: #D1ABD7;
+}
+
+.form-control::placeholder {
+    color: #D1ABD7;   
+    font-size: 16px;  
+}
+
+.form-control:focus {
+    box-shadow: 0 0 8px rgba(244, 133, 244, 0.5);
+    background: none;
+    color: #D1ABD7;
+}
+
+.form-control.is-invalid {
+    border-color: #ff4d4d !important;
+}
+
+.form-control.is-valid {
+    border-color: #4df3ff !important;
+}
+
+.btn-primary {
+    background-color: #AE9CE2; 
+    color: #1E1E1E;  
+    border-radius: 100px;
+    padding: 10px 120px;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #C8ACF0;  
+    color: #1E1E1E !important;
+}
+
+textarea.form-control {
+    resize: none;
+    border-radius: 22px;
+}
+
+.form-check-input {
+    border: 2px solid #D1ABD7;
+    background-color: #1E1E1E;
+}
+
+.form-check-input:checked {
+    background-color: #AE9CE2; 
+    border-color: #AE9CE2;
+}
+
+.form-check-label {
+    color: #D1ABD7; 
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 5px;
+    filter: invert(72%) sepia(18%) saturate(1038%) hue-rotate(213deg) brightness(94%) contrast(93%);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+    background-color: rgba(174, 156, 226, 0.2);
+}

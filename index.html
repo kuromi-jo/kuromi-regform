@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Kuromi</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="register-container">
+        <div class="icon-wrapper">
+            <img src="kuromi icon.png" alt="Kuromi Icon">
+        </div>
+
+        <div class="container mt-4">
+            <form id="registrationForm" novalidate>
+                <div class="row mb-3">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <input type="text" class="form-control" id="firstName" placeholder="First name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" class="form-control" id="lastName" placeholder="Last name" required>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <input type="text" class="form-control" id="username" placeholder="Username" required>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" class="form-control" id="contactNumber" placeholder="Contact No." required>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <input type="email" class="form-control" id="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="date" class="form-control" id="birthDate" required>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <select class="form-control" id="sex" required>
+                            <option selected disabled value="">Sex</option>
+                            <option>Female</option>
+                            <option>Male</option>
+                            <option>Non-binary</option>
+                            <option>Prefer not to say</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <select class="form-control" id="Region" required>
+                            <option selected disabled value="">Region</option>
+                            <option>NCR - National Capital Region</option>
+                            <option>CAR - Cordillera Administrative Region</option>
+                            <option>Region I - Ilocos Region</option>
+                            <option>Region II - Cagayan Valley</option>
+                            <option>Region III - Central Luzon</option>
+                            <option>Region IV-A - CALABARZON</option>
+                            <option>Region IV-B - MIMAROPA</option>
+                            <option>Region V - Bicol Region</option>
+                            <option>Region VI - Western Visayas</option>
+                            <option>Region VII - Central Visayas</option>
+                            <option>Region VIII - Eastern Visayas</option>
+                            <option>NIR - Negros Island Region</option>
+                            <option>Region IX - Zamboanga Peninsula</option>
+                            <option>Region X - Northern Mindanao</option>
+                            <option>Region XI - Davao Region</option>
+                            <option>Region XII - SOCCSKSARGEN</option>
+                            <option>Region XIII - Caraga</option>
+                            <option>BARMM - Bangsamoro Autonomous Region in Muslim Mindanao</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-12">
+                        <textarea class="form-control" id="homeAddress" placeholder="Home Address" rows="3" required></textarea>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <input type="password" class="form-control" id="password" placeholder="Password" required>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm Password" required>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="checkbox1" required>
+                            <label class="form-check-label" for="checkbox1">I agree to the Terms and Conditions</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="checkbox2">
+                            <label class="form-check-label" for="checkbox2">Notify me with offers and updates!</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-12 d-flex justify-content-center">
+                        <button type="submit" class="btn btn-primary">Join Kuromi</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
